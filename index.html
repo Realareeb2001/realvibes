@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Real Vibes</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Brush Script MT', cursive;
+  background:#c60dd3;
+}
+
+/* HEADER */
+h1{
+  text-align:center;
+  color:rgb(239, 226, 236);
+  margin-top:20px;
+}
+
+/* SIDEBAR */
+button.menu-btn{
+  position:fixed;
+  top:15px;
+  left:15px;
+  font-size:28px;
+  border:none;
+  background:none;
+  cursor:pointer;
+  z-index:1001;
+}
+
+#menu{
+  position:fixed;
+  top:0;
+  left:-220px;
+  width:220px;
+  height:100%;
+  background:purple;
+  transition:.3s;
+  padding-top:60px;
+  z-index:1000;
+}
+
+#menu.show{left:0;}
+
+#menu a{
+  display:block;
+  color:white;
+  text-decoration:none;
+  padding:15px;
+}
+
+.close{
+  position:absolute;
+  top:10px;
+  right:15px;
+  font-size:30px;
+  border:none;
+  background:none;
+  color:white;
+  cursor:pointer;
+}
+
+/* CARDS */
+.row{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:80px;
+  flex-wrap:wrap;
+}
+
+.box{
+  background:white;
+  padding:20px;
+  text-align:center;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  width:320px;
+}
+
+.box img{
+  width:300px;
+  border-radius:10px;
+}
+
+h2{
+  color:#8b08ab;
+}
+
+/* BUY BUTTON */
+.buy-btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:12px 25px;
+  background:linear-gradient(135deg,#8b08ab,#f7a8b8);
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.buy-btn:hover{
+  transform:translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU BUTTON -->
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<!-- SIDEBAR -->
+<div id="menu">
+  <button class="close" onclick="toggleMenu()">×</button>
+  <a href="index.html">Home</a>
+  <a href="Gaming Consoles.html">Gaming Consoles</a>
+  <a href="Gaming Laptops.html">Gaming Laptops</a>
+  <a href="DSLR Cameras.html">DSLR Cameras</a>
+  <a href="Smartphones.html">Smartphones</a>
+</div>
+
+<!-- WEBSITE TITLE -->
+<h1>Real Vibes</h1>
+    <marquee class="marq"
+             bgcolor="Pink" 
+             direction="left" 
+             loop="">
+        Welcome to Real Vibes - Your Ultimate Tech Guide
+    </marquee>
+
+<!-- PRODUCTS -->
+<div class="row">
+
+  <div class="box">
+    <img src="./images/ps5.jpg" alt="Playstation 5">
+    <h2>PlayStation 5</h2>
+    <div class="price">$640</div>
+    <a class="buy-btn" href="https://www.amazon.com/dp/B0CKZGY5B6" target="_blank">Buy Now</a>
+  </div>
+
+  <div class="box">
+    <img src="./images/xbox-series-x.jpg" alt="Xbox Series X">
+    <h2>Xbox Series X</h2>
+    <div class="price">$598</div>
+    <a class="buy-btn" href="https://www.amazon.com/Xbox-X-1TB-Digital/dp/B0DCD9LGHY/ref=pd_vtp_d_sccl_1_2/145-7061131-5341801?pd_rd_w=DKwJA&content-id=amzn1.sym.2aec5a0f-72e8-4d2b-85c5-8e0dd71765ff&pf_rd_p=2aec5a0f-72e8-4d2b-85c5-8e0dd71765ff&pf_rd_r=H0HM9R9C0R5NNM5KDQVB&pd_rd_wg=MCuna&pd_rd_r=98049e84-70b0-404c-a978-45023a2cfe68&pd_rd_i=B0DCD9LGHY&th=1" target="_blank">Buy Now</a>
+  </div>
+
+  <div class="box">
+    <img src="./images/steam-deck.webp" alt="Steam Deck">
+    <h2>Steam Deck</h2>
+     <div class="price">$1117</div>
+    <a class="buy-btn" href="https://www.amazon.com/dp/B0CQ3L4726" target="_blank">Buy Now</a>
+  </div>
+
+  <div class="box">
+    <img src="./images/samsung-galaxy-s26-ultra.jpg" alt="Samsung Galaxy S26 Ultra">
+    <h2>Samsung Galaxy S26 Ultra</h2>
+      <div class="price">$1100</div>
+    <a class="buy-btn" href="https://www.amazon.com/Samsung-Unlocked-Smartphone-Charging-Warranty/dp/B0G4SWDH8P/ref=sr_1_1?crid=2R7A30K1Y6Q0D&dib=eyJ2IjoiMSJ9.UGdEoM5aw5gNWeBjDWz9tK42yAEeE6EIaKq4KU2fgSlK_Gz4naxwDv2XMuDj5OcJkraGn-7xXYDTV2YH0ZmPbSQ3f23SpetJdTkcC5It_V2nd6g9UhR2__9m9OSw2LBa5yZqpMKsJIfHM5AtTk0kvws_wHi-jCh0TaPLPWIzSZN4MgN_89wyVg9obqVZhJpENKXMRwn71DsIMf_IWaUdN8QftGElhA_40wRMpwqjvf8.HWQYI8QKg_uquqqkBy1hNamSQ5yQqywlmdqN7ZhCvhA&dib_tag=se&keywords=samsung%2Bgalaxy%2Bs26%2Bultra&qid=1781455408&sprefix=sams%2Caps%2C345&sr=8-1&th=1" target="_blank">Buy Now</a>
+  </div>
+
+ <div class="box">
+    <img src="./images/xiaomi-17t-pro.webp" alt="Xiaomi 17t Pro">
+    <h2>Xiaomi 17t Pro</h2>
+    <div class="price">$870</div>
+    <a class="buy-btn" href="https://www.amazon.com/XIAOMI-17T-Compatible-Pro-2602EPTC0G/dp/B0GS67L6Y6/ref=sr_1_1?crid=1JI9S2PY11IIB&dib=eyJ2IjoiMSJ9._I8u70pXS6DQpuZh3A1uwYjnF7NMKCFwXiZqdlaMuMSSxwHNvp-iAQDw1m5rrkfium9dHrrCVTLZM0EWsGlRBMZ3hCCNM3aJZbIV-8DdLq6oDvdDWhwSFSwIHbNpR1E93aAsh9DQpVr3E58L81iTS9yYH8Wp2DBUIwbMfRayaywgdx2q6YlOXIyBs4j9Wlm-Cg70vfrPBfZ6BDgzGi729hRnjlblUmpMz9I4aqAqORY.KPAhKZUcNfmCiWvBhJgo53-ejjNQcSmbRDx8okotApw&dib_tag=se&keywords=xiaomi%2B17t%2Bultra&qid=1781502788&sprefix=xiaomi%2B17t%2Bultra%2Caps%2C318&sr=8-1&th=1" target="_blank">Buy Now</a>
+  </div>
+
+<div class="box">
+   <img src="./images/motorola-razr-60-ultra.jpg" alt="Motorola Razr 60 Ultra">
+   <h2>Motorola Razr 60 Ultra</h2>
+   <div class="price">$1500</div>
+   <a class="buy-btn" href="https://www.amazon.com/Motorola-Unlocked-Camera-Pantone-Orient/dp/B0GSH2N9P7/ref=sr_1_4?crid=FLZX4Q1LDUC3&dib=eyJ2IjoiMSJ9.VA_d2B987v1ficuHRAA-nVzAQGCd2D5j9IbizaTPA6c8pggjsUJkwg1pbdJWnLZ-EYfCD8ijsGsXKqcjAd4KyHuL25neIuyAFaTwlPNMsCErHjeDLJIH-KDSDPbB2rQQgdrjDn7nXck5F_pfhyAmyfgkoHuqgmHweQDVV5AWE37ZcrZiKuyFXRhnKLkZD7uBLTYC_ZCp-9cJpeQEgLiDmK9F8_LR_Q_-aXFI7ZdIdU8.fyuDEfamqbwa5Amdg2MZTHwFgIliJXoa4Vryc8ZB1EI&dib_tag=se&keywords=motorola+razr+fold&qid=1781505460&sprefix=motorola+razr+fold%2Caps%2C378&sr=8-4" target="_blank">Buy Now</a>
+ </div>
+
+<div class="box">
+   <img src="./images/acer-nitro-v-1650.jpg" alt="Acer Nitro V">
+   <h2>Acer Nitro V</h2>
+   <div class="price">$800</div>
+   <a class="buy-btn" href="https://www.amazon.com/i5-13420H-Processor-GeForce-Display-ANV15-52-586Z/dp/B0F5KTGDS9/ref=sr_1_3?crid=195CZVM1PYYC1&dib=eyJ2IjoiMSJ9.GasB9LkXSEynyYWdnOwLBk5U0M0zqduTfoypcLmtgvvwBpP_mTn7Xc3znualA7Ttmj0uquIVUuB-GTtI2Ueb7JGwwb62VUF0r9xCZVdw9ctsLjFzXdeYKh5msLZCQ8FcwATgf5juRz2L3HaOARziGgDO8OZ5H1MUDaEdiFrqwhyYSxU66VuU_eSPPmHRVSoKezgXPAIdRTmgOlxFvGMpG_8UqMS0v_c7Pr5Is3yTlYs.kbqtDgWN_Egvmxqo3fyKfbDbnTKCjRMRhwSuqmaQVOY&dib_tag=se&keywords=acer+nitro+5&qid=1781507373&sprefix=acer+nitro%2Caps%2C369&sr=8-3" target="_blank">Buy Now</a>
+</div>
+
+<div class="box">
+  <img src="./images/lenovo-legion-5i.webp" alt="Lenovo Legion 5i">
+  <h2>Lenovo Legion 5i</h2>
+  <div class="price">$1815</div>
+  <a class="buy-btn" href="https://www.amazon.com/Lenovo-Legion-i7-14700HX-Display-165Hz-Rate-NVIDIA%C2%AE/dp/B0F6NRYPPG/ref=sr_1_1_sspa?crid=G33AE0NZKD8P&dib=eyJ2IjoiMSJ9.rVpkZArZuTlu-aIPtK05J7zSr9SB4cNavprRlGmdHYZAElASr67DC1ZO4FDd_sL1zGa_OoFG4fr8psvGeSN6_wnBE9YcRQ9WXoB4CnUk1JN1NAvXZAeMI5Zuj3Hn_iZk4cv8nDDqXQ6wywPUhlDXX0o6kmECPUX9l7DBTUSs_m2rumNVqcYVLtGMgFHnQB4HZcQQDY6OvMkAnI0bswsCR-NMd_aMIDo3yFGPEeDn1K8.jBmviyopo4rQL0TepBevOSwvT6AzV87E2WITTTTQeL0&dib_tag=se&keywords=lenovo%2Blegion%2Bpro%2B7i&qid=1781509172&sprefix=lenovo%2Blegion%2BP%2Caps%2C383&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1" target="_blank">Buy Now</a>
+</div>
+
+<div class="box">
+  <img src="./images/asus-rog-strix-g16.webp" alt="ASUS rog strix G16">
+  <h2>ASUS rog strix G16</h2>
+  <div class="price">$1550
+  <a class="buy-btn" href="https://www.amazon.com/ASUS-ROG-Strix-Gaming-Laptop/dp/B0DZZWMB2L/ref=sr_1_12_sspa?crid=O3SMG3K2BO1D&dib=eyJ2IjoiMSJ9.UVQIM1J4GNzYoZJ988gU6kxwk-VEOZGFQIqp0MREDx2iPRs_sFIY0aEX3yP5JzSgVT98qwD5LfKVcP85m6NgX0e2DJzIprIqffnJPYlYxlgbrVWIB-Y2HIIWzrI1LsMkjmXhJVlDo9SkRbA8V-r2q3gA5WpHEO1JKoBNcUt8ZlhB8H_o31pdNqJfNMalEkn0mqfB3HdDMYVMnKNXMOgvjXgpX0ugblRy2SRG4TYaF6U.BouRNVehoIX-ZQP89027Hb4AjjIBT9L8cm3jq0vM9_U&dib_tag=se&keywords=hp%2Bomen%2B17&qid=1781509580&sprefix=hp%2Bomen%2B17%2Caps%2C411&sr=8-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1" target="_blank">Buy Now</a>
+  </div>
+
+<script>
+function toggleMenu(){
+  document.getElementById("menu").classList.toggle("show");
+}
+</script>
